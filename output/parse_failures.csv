@@ -1,0 +1,18 @@
+company_id,metric_type,raw_text,reason
+SBILIFE,compounded_sales_growth,TTM:            43%,Regex mismatch
+SBILIFE,compounded_profit_growth,TTM:                 18%,Regex mismatch
+SBILIFE,stock_price_cagr,     1 Year:         -2%,Regex mismatch
+SBILIFE,roe,Last Year:      12%,Regex mismatch
+TCS,compounded_sales_growth,TTM:            5%             ,Regex mismatch
+TCS,compounded_profit_growth,TTM:                 8%,Regex mismatch
+TCS,roe,Last Year:       52%,Regex mismatch
+WIPRO,stock_price_cagr,      3 Years:      -1%,Regex mismatch
+WIPRO,compounded_sales_growth,TTM:           -3%,Regex mismatch
+WIPRO,compounded_profit_growth,TTM:                 1%,Regex mismatch
+WIPRO,roe,Last Year:       14%,Regex mismatch
+HDFCBANK,compounded_sales_growth,TTM:            47%,Regex mismatch
+HDFCBANK,compounded_profit_growth,TTM:                27%,Regex mismatch
+HDFCBANK,roe,Last Year:    17%,Regex mismatch
+INFY,compounded_sales_growth,TTM:            3%,Regex mismatch
+INFY,compounded_profit_growth,TTM:                 8%,Regex mismatch
+INFY,roe,Last Year:     32%,Regex mismatch
